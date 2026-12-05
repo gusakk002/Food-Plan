@@ -1,0 +1,688 @@
+{
+  "title": "Food Plan fictional receipt examples",
+  "count": 25,
+  "plannedCatalogSize": 100,
+  "disclaimer": "All entries are synthetic examples for testing receipt layouts. They are not real purchases, store prices, or current offers.",
+  "receipts": [
+    {
+      "sampleId": "DEMO-001",
+      "isFictionalDemo": true,
+      "store": "Demo Market North",
+      "date": "2026-11-01",
+      "items": [
+        {
+          "name": "Oats",
+          "examplePriceDKK": 18.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Apples",
+          "examplePriceDKK": 22.0,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 40.0,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    },
+    {
+      "sampleId": "DEMO-002",
+      "isFictionalDemo": true,
+      "store": "Example Groceries",
+      "date": "2026-11-02",
+      "items": [
+        {
+          "name": "Pasta",
+          "examplePriceDKK": 12.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Bread",
+          "examplePriceDKK": 17.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Carrots",
+          "examplePriceDKK": 11.0,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 40.0,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    },
+    {
+      "sampleId": "DEMO-003",
+      "isFictionalDemo": true,
+      "store": "Sample Food Store",
+      "date": "2026-11-03",
+      "items": [
+        {
+          "name": "Eggs",
+          "examplePriceDKK": 25.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Rice",
+          "examplePriceDKK": 21.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Beans",
+          "examplePriceDKK": 9.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Potatoes",
+          "examplePriceDKK": 20.0,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 75.0,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    },
+    {
+      "sampleId": "DEMO-004",
+      "isFictionalDemo": true,
+      "store": "Fictional Pantry",
+      "date": "2026-11-04",
+      "items": [
+        {
+          "name": "Yoghurt",
+          "examplePriceDKK": 14.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Bananas",
+          "examplePriceDKK": 19.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Cheese",
+          "examplePriceDKK": 28.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Oats",
+          "examplePriceDKK": 18.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Apples",
+          "examplePriceDKK": 22.0,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 101.0,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    },
+    {
+      "sampleId": "DEMO-005",
+      "isFictionalDemo": true,
+      "store": "Demo Discount Shop",
+      "date": "2026-11-05",
+      "items": [
+        {
+          "name": "Potatoes",
+          "examplePriceDKK": 20.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Frozen peas",
+          "examplePriceDKK": 15.0,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 35.0,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    },
+    {
+      "sampleId": "DEMO-006",
+      "isFictionalDemo": true,
+      "store": "Demo Market North",
+      "date": "2026-11-06",
+      "items": [
+        {
+          "name": "Oats",
+          "examplePriceDKK": 18.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Apples",
+          "examplePriceDKK": 22.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Tomatoes",
+          "examplePriceDKK": 16.0,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 56.0,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    },
+    {
+      "sampleId": "DEMO-007",
+      "isFictionalDemo": true,
+      "store": "Example Groceries",
+      "date": "2026-11-07",
+      "items": [
+        {
+          "name": "Pasta",
+          "examplePriceDKK": 12.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Bread",
+          "examplePriceDKK": 17.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Carrots",
+          "examplePriceDKK": 11.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Yoghurt",
+          "examplePriceDKK": 14.0,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 54.0,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    },
+    {
+      "sampleId": "DEMO-008",
+      "isFictionalDemo": true,
+      "store": "Sample Food Store",
+      "date": "2026-11-08",
+      "items": [
+        {
+          "name": "Eggs",
+          "examplePriceDKK": 25.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Rice",
+          "examplePriceDKK": 21.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Beans",
+          "examplePriceDKK": 9.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Potatoes",
+          "examplePriceDKK": 20.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Frozen peas",
+          "examplePriceDKK": 15.0,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 90.0,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    },
+    {
+      "sampleId": "DEMO-009",
+      "isFictionalDemo": true,
+      "store": "Fictional Pantry",
+      "date": "2026-11-09",
+      "items": [
+        {
+          "name": "Yoghurt",
+          "examplePriceDKK": 14.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Bananas",
+          "examplePriceDKK": 19.0,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 33.0,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    },
+    {
+      "sampleId": "DEMO-010",
+      "isFictionalDemo": true,
+      "store": "Demo Discount Shop",
+      "date": "2026-11-10",
+      "items": [
+        {
+          "name": "Potatoes",
+          "examplePriceDKK": 20.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Frozen peas",
+          "examplePriceDKK": 15.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Milk",
+          "examplePriceDKK": 13.5,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 48.5,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    },
+    {
+      "sampleId": "DEMO-011",
+      "isFictionalDemo": true,
+      "store": "Demo Market North",
+      "date": "2026-11-11",
+      "items": [
+        {
+          "name": "Oats",
+          "examplePriceDKK": 18.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Apples",
+          "examplePriceDKK": 22.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Tomatoes",
+          "examplePriceDKK": 16.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Eggs",
+          "examplePriceDKK": 25.0,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 81.0,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    },
+    {
+      "sampleId": "DEMO-012",
+      "isFictionalDemo": true,
+      "store": "Example Groceries",
+      "date": "2026-11-12",
+      "items": [
+        {
+          "name": "Pasta",
+          "examplePriceDKK": 12.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Bread",
+          "examplePriceDKK": 17.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Carrots",
+          "examplePriceDKK": 11.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Yoghurt",
+          "examplePriceDKK": 14.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Bananas",
+          "examplePriceDKK": 19.0,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 73.0,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    },
+    {
+      "sampleId": "DEMO-013",
+      "isFictionalDemo": true,
+      "store": "Sample Food Store",
+      "date": "2026-11-13",
+      "items": [
+        {
+          "name": "Eggs",
+          "examplePriceDKK": 25.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Rice",
+          "examplePriceDKK": 21.0,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 46.0,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    },
+    {
+      "sampleId": "DEMO-014",
+      "isFictionalDemo": true,
+      "store": "Fictional Pantry",
+      "date": "2026-11-14",
+      "items": [
+        {
+          "name": "Yoghurt",
+          "examplePriceDKK": 14.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Bananas",
+          "examplePriceDKK": 19.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Cheese",
+          "examplePriceDKK": 28.0,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 61.0,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    },
+    {
+      "sampleId": "DEMO-015",
+      "isFictionalDemo": true,
+      "store": "Demo Discount Shop",
+      "date": "2026-11-15",
+      "items": [
+        {
+          "name": "Potatoes",
+          "examplePriceDKK": 20.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Frozen peas",
+          "examplePriceDKK": 15.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Milk",
+          "examplePriceDKK": 13.5,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Pasta",
+          "examplePriceDKK": 12.0,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 60.5,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    },
+    {
+      "sampleId": "DEMO-016",
+      "isFictionalDemo": true,
+      "store": "Demo Market North",
+      "date": "2026-11-16",
+      "items": [
+        {
+          "name": "Oats",
+          "examplePriceDKK": 18.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Apples",
+          "examplePriceDKK": 22.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Tomatoes",
+          "examplePriceDKK": 16.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Eggs",
+          "examplePriceDKK": 25.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Rice",
+          "examplePriceDKK": 21.0,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 102.0,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    },
+    {
+      "sampleId": "DEMO-017",
+      "isFictionalDemo": true,
+      "store": "Example Groceries",
+      "date": "2026-11-17",
+      "items": [
+        {
+          "name": "Pasta",
+          "examplePriceDKK": 12.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Bread",
+          "examplePriceDKK": 17.0,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 29.0,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    },
+    {
+      "sampleId": "DEMO-018",
+      "isFictionalDemo": true,
+      "store": "Sample Food Store",
+      "date": "2026-11-18",
+      "items": [
+        {
+          "name": "Eggs",
+          "examplePriceDKK": 25.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Rice",
+          "examplePriceDKK": 21.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Beans",
+          "examplePriceDKK": 9.0,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 55.0,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    },
+    {
+      "sampleId": "DEMO-019",
+      "isFictionalDemo": true,
+      "store": "Fictional Pantry",
+      "date": "2026-11-19",
+      "items": [
+        {
+          "name": "Yoghurt",
+          "examplePriceDKK": 14.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Bananas",
+          "examplePriceDKK": 19.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Cheese",
+          "examplePriceDKK": 28.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Oats",
+          "examplePriceDKK": 18.0,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 79.0,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    },
+    {
+      "sampleId": "DEMO-020",
+      "isFictionalDemo": true,
+      "store": "Demo Discount Shop",
+      "date": "2026-11-20",
+      "items": [
+        {
+          "name": "Potatoes",
+          "examplePriceDKK": 20.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Frozen peas",
+          "examplePriceDKK": 15.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Milk",
+          "examplePriceDKK": 13.5,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Pasta",
+          "examplePriceDKK": 12.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Bread",
+          "examplePriceDKK": 17.0,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 77.5,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    },
+    {
+      "sampleId": "DEMO-021",
+      "isFictionalDemo": true,
+      "store": "Demo Market North",
+      "date": "2026-11-21",
+      "items": [
+        {
+          "name": "Oats",
+          "examplePriceDKK": 18.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Apples",
+          "examplePriceDKK": 22.0,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 40.0,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    },
+    {
+      "sampleId": "DEMO-022",
+      "isFictionalDemo": true,
+      "store": "Example Groceries",
+      "date": "2026-11-22",
+      "items": [
+        {
+          "name": "Pasta",
+          "examplePriceDKK": 12.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Bread",
+          "examplePriceDKK": 17.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Carrots",
+          "examplePriceDKK": 11.0,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 40.0,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    },
+    {
+      "sampleId": "DEMO-023",
+      "isFictionalDemo": true,
+      "store": "Sample Food Store",
+      "date": "2026-11-23",
+      "items": [
+        {
+          "name": "Eggs",
+          "examplePriceDKK": 25.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Rice",
+          "examplePriceDKK": 21.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Beans",
+          "examplePriceDKK": 9.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Potatoes",
+          "examplePriceDKK": 20.0,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 75.0,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    },
+    {
+      "sampleId": "DEMO-024",
+      "isFictionalDemo": true,
+      "store": "Fictional Pantry",
+      "date": "2026-11-24",
+      "items": [
+        {
+          "name": "Yoghurt",
+          "examplePriceDKK": 14.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Bananas",
+          "examplePriceDKK": 19.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Cheese",
+          "examplePriceDKK": 28.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Oats",
+          "examplePriceDKK": 18.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Apples",
+          "examplePriceDKK": 22.0,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 101.0,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    },
+    {
+      "sampleId": "DEMO-025",
+      "isFictionalDemo": true,
+      "store": "Demo Discount Shop",
+      "date": "2026-11-25",
+      "items": [
+        {
+          "name": "Potatoes",
+          "examplePriceDKK": 20.0,
+          "quantity": "1 pack"
+        },
+        {
+          "name": "Frozen peas",
+          "examplePriceDKK": 15.0,
+          "quantity": "1 pack"
+        }
+      ],
+      "totalDKK": 35.0,
+      "note": "Fictional example only. Not a real receipt, current offer, or statement of a store's prices."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "food-plan",
+  "version": "3.7.0",
+  "private": true,
+  "description": "Food Plan Universe: guided cooking, 3D kitchen, receipts, basket estimates, Cooking Academy and Railway-ready SQLite storage",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test",
+    "check": "node --check server.js && node --check public/app.js && node --check public/kitchen3d.js && node --check public/sw.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "web-push": "^3.6.7"
+  }
+}

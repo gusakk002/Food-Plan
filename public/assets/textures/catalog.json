@@ -1,0 +1,21 @@
+{
+  "pack": "Food Plan Kitchen Material Pack 1",
+  "version": "3.0.0",
+  "license": "Original procedural textures created for Food Plan. All included files may be redistributed with this project.",
+  "materials": [
+    {"file":"walnut-grain.jpg","name":"Walnut grain","use":"Open shelves and warm wood trim","tileable":true},
+    {"file":"veined-marble.jpg","name":"Warm veined marble","use":"Main serving-island countertop","tileable":true},
+    {"file":"light-terrazzo.jpg","name":"Light terrazzo","use":"Coffee nook countertop","tileable":true},
+    {"file":"brushed-copper.jpg","name":"Brushed copper","use":"Faucet, appliance handles and metal accents","tileable":true},
+    {"file":"subway-tile.jpg","name":"Ivory subway tile","use":"Secondary backsplash panel","tileable":true},
+    {"file":"natural-linen.jpg","name":"Natural linen","use":"Window drapes and soft furnishing","tileable":true},
+    {"file":"dark-granite.jpg","name":"Dark granite","use":"Hob worktop","tileable":true},
+    {"file":"sage-ceramic.jpg","name":"Sage glazed ceramic","use":"Cookware and countertop vessels","tileable":true},
+    {"file":"chalk-concrete.jpg","name":"Chalk concrete","use":"Decorative wall niche","tileable":true},
+    {"file":"pale-ash-wood.jpg","name":"Pale ash wood","use":"Coffee nook cabinetry","tileable":true},
+    {"file":"woven-jute.jpg","name":"Woven jute","use":"Floor runner","tileable":true},
+    {"file":"speckled-stoneware.jpg","name":"Speckled stoneware","use":"Cookware lids and tableware accents","tileable":true},
+    {"file":"deep-sage-lacquer.jpg","name":"Deep sage lacquer","use":"Island base and fridge front","tileable":true},
+    {"file":"blush-limestone.jpg","name":"Blush limestone","use":"Counter edge trim","tileable":true}
+  ]
+}

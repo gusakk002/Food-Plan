@@ -1,0 +1,19 @@
+{
+  "storeId": "netto",
+  "sourceName": "Retailer flyer or official offer source",
+  "sourceUrl": "https://example.com/replace-with-real-source",
+  "checkedAt": "YYYY-MM-DD",
+  "offers": [
+    {
+      "productKey": "stable-product-name-or-id",
+      "product": "Product name",
+      "display": "Product name and pack size",
+      "price": 0.00,
+      "unit": "per pack / per kg / per litre",
+      "category": "Fruit & vegetables",
+      "details": "Optional notes about pack size or conditions",
+      "validFrom": "YYYY-MM-DD",
+      "validUntil": "YYYY-MM-DD"
+    }
+  ]
+}
