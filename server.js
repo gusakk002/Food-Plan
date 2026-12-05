@@ -1216,7 +1216,7 @@ app.delete('/api/receipts/:id',requireAuth,(req,res)=>{
 
 // Food Plan v2.1: private pantry inventory with additive migration.
 app.get('/api/pantry',requireAuth,(req,res)=>{
- const items=db.prepare('SELECT id,name,quantity,category,expires_on,notes,created_at,updated_at FROM pantry_items WHERE user_id=? ORDER BY CASE WHEN expires_on="" THEN 1 ELSE 0 END,expires_on,name').all(req.user.id);
+ const items=db.prepare("SELECT id,name,quantity,category,expires_on,notes,created_at,updated_at FROM pantry_items WHERE user_id=? ORDER BY CASE WHEN expires_on='' THEN 1 ELSE 0 END,expires_on,name").all(req.user.id);
  res.json({items});
 });
 app.post('/api/pantry',requireAuth,(req,res)=>{
